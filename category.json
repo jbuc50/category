@@ -120,6 +120,13 @@
       "enabled": true
     },
     {
+      "id": "bdix3",
+      "title": "BDIX 3",
+      "logo": "https://i.postimg.cc/cL2d5hpt/BDIX-Live-Zone-TV-Badge-Logo-Photoroom.png",
+      "playlistUrl": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/new_isp.m3u",
+      "enabled": true
+    },
+    {
       "id": "livezontv",
       "title": "LiveZone TV",
       "logo": "https://i.postimg.cc/ydTQsc26/ee-Photoroom.png",
