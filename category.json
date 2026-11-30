@@ -98,6 +98,13 @@
       "playlistUrl": "https://iptv-org.github.io/iptv/countries/pk.m3u",
       "enabled": true
     },
+     {
+      "id": "ottplus",
+      "title": "OTTPlus",
+      "logo": "https://i.postimg.cc/3Jcyd5yQ/Glossy-Ottplus-Streaming-Badge-Photoroom.png",
+      "playlistUrl": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
+      "enabled": true
+    },
     {
       "id": "bdix1",
       "title": "BDIX 1",
