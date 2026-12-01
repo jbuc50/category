@@ -8,8 +8,8 @@
       "enabled": true
     },
     {
-      "id": "sports",
-      "title": "Sports",
+      "id": "allcountry",
+      "title": "all country",
       "logo": "https://i.postimg.cc/K8073rK1/sports-logo.png",
       "playlistUrl": "https://raw.githubusercontent.com/jbuc50/All-country/refs/heads/main/allcountry.json",
       "enabled": true
