@@ -8,6 +8,13 @@
       "enabled": true
     },
     {
+      "id": "sports",
+      "title": "Sports",
+      "logo": "https://i.postimg.cc/K8073rK1/sports-logo.png",
+      "playlistUrl": "https://raw.githubusercontent.com/jbuc50/All-country/refs/heads/main/allcountry.json",
+      "enabled": true
+    },
+    {
       "id": "movies",
       "title": "Movies",
       "logo": "https://i.postimg.cc/BvwCkcsy/movies-logo.png",
