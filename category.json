@@ -374,7 +374,7 @@
     {
       "id": "TestCategory–CurrentlyUnderTesting",
       "title": "Test Category – Currently Under Testing",
-      "logo": "https://i.postimg.cc/4NBkk4fT/20250529-102724.png",
+      "logo": "",
       "playlistUrl": "https://raw.githubusercontent.com/jbuc50/All-country/refs/heads/main/allcountry.json",
       "enabled": true
     }
